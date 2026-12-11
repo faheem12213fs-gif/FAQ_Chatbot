@@ -1,0 +1,31 @@
+
+[
+  {
+    "question": "How can I apply for admission?",
+    "variations": [
+      "How do I join the college?",
+      "What is the admission procedure?",
+      "How can I get admission?",
+      "Tell me how to apply to college"
+    ],
+    "answer": "You can apply through the college admission portal."
+  },
+  {
+    "question": "What courses are available?",
+    "variations": [
+      "Which courses does the college offer?",
+      "Tell me about available courses",
+      "What can I study in this college?"
+    ],
+    "answer": "The college offers undergraduate and postgraduate courses."
+  },
+  {
+    "question": "How can I pay college fees?",
+    "variations": [
+      "How to pay my fees?",
+      "What is the fee payment procedure?",
+      "Can I pay fees online?"
+    ],
+    "answer": "You can pay fees through the online payment portal."
+  }
+]
